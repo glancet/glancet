@@ -19,8 +19,8 @@ Run several coding agents at once and you lose track of which one is thinking,
 which is blocked on your approval, and which one already finished. Glancet puts
 that answer where you are already looking.
 
-A pixel-art alien lives in the notch. It marches while an agent works and shows
-elapsed time. Hover to expand every session, your usage bars, and recent
+Glim, a one-eyed pixel-art alien, lives in the notch. It bounces while an agent
+works and shows elapsed time. Hover to expand every session, your usage bars, and recent
 history. On external monitors nothing appears until something actually needs
 you — an approval, a completion, a near-limit warning — and then it gets out of
 the way.
@@ -75,15 +75,15 @@ app itself, cryptographically verified before they install.
 
 ## Agents
 
-Fourteen agents connect today. Eleven have been exercised end to end against a
-real install; Grok Build, pi and Oh My Pi are new and marked **beta**.
+Fourteen agents connect today. Twelve have been exercised end to end against a
+real install; pi and Oh My Pi are new and marked **beta**.
 
 | Agent | Notes |
 |---|---|
 | Claude Code | the fully wired one: approvals, questions, usage limits, transcript enrichment |
 | Gemini CLI | hooks run synchronously there, so Glancet's stay async and short |
-| Codex, Cursor, Kimi CLI, Qwen Code, Qoder, CodeBuddy, Factory, OpenCode, ZCode | connected via each agent's own hook or plugin format |
-| Grok Build, pi, Oh My Pi | **beta** — written from their hook/extension formats, not yet run against a real install |
+| Codex, Cursor, Kimi CLI, Qwen Code, Qoder, CodeBuddy, Factory, OpenCode, ZCode, Grok Build | connected via each agent's own hook or plugin format |
+| pi, Oh My Pi | **beta** — written from their extension format, not yet run against a real install |
 
 A newly added agent carries a **beta** tag in Settings until someone has
 actually run it — Glancet doesn't claim more than has been measured.
